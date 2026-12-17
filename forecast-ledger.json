@@ -2,11 +2,731 @@
   "version": 1,
   "ledger": "DeepRise Central Forecast Ledger",
   "started_at": "2026-08-28T13:47:00Z",
-  "generated_at": "2026-12-16T18:51:03.152Z",
+  "generated_at": "2026-12-17T00:43:52.460Z",
   "source": "GitHub Actions central V17.0 pre-move publisher + Binance public market data; optional CoinGlass authenticated intelligence; historical verified cohorts retained",
   "integrity_note_ar": "هذا سجل مركزي موحّد يبدأ من 28 أغسطس 2026. يعرض توصيات DeepRise التي تم تسجيلها فعليًا بعد تفعيل السجل المركزي، ولا تُحذف النتائج بسبب تحديث التطبيق. كل تحديث للسجل يُحفظ في GitHub بتاريخ Commit قابل للمراجعة.",
   "integrity_note_en": "This is a unified central ledger starting August 28, 2026. It shows DeepRise forecasts actually recorded after central tracking was enabled. App updates do not delete results, and every ledger refresh is preserved in GitHub commit history.",
   "records": [
+    {
+      "forecast_id": "2026-12-17-MARSCOINUSDT",
+      "source": "central-v17-pre-move",
+      "method": "V17.0 4H Pre-Move Confluence / accumulation + compression + flow + momentum turn + anti-chase",
+      "symbol": "MARSCOINUSDT",
+      "side": "SHORT",
+      "created_at": "2026-12-17T00:43:08.821Z",
+      "entry": 0.0334,
+      "tp1": 0.03067214285714286,
+      "tp2": 0.028489857142857147,
+      "sl": 0.035218571428571425,
+      "status": "ACTIVE",
+      "score": 75,
+      "predictive": {
+        "model_version": "V17.0 Pre-Move Confluence",
+        "score": 70.8,
+        "coverage_pct": 70.0,
+        "grade": "B",
+        "order_flow": {
+          "available": true,
+          "provider": "Binance closed 15m klines",
+          "taker_buy_ratio": 0.46166,
+          "cvd_proxy_pct": -7.6675,
+          "taker_ratio_acceleration_pp": -19.5192,
+          "alignment": "ALIGNED",
+          "score": 69.2
+        },
+        "liquidity_proxy": {
+          "available": true,
+          "provider": "Binance swing-liquidity proxy",
+          "target_price": 0.0319,
+          "distance_pct": 4.491,
+          "atr_distance": 1.04,
+          "alignment": "AHEAD",
+          "score": 65.0,
+          "note": "Swing-liquidity proxy; not a liquidation heatmap."
+        },
+        "liquidation_map": {
+          "available": false,
+          "provider": "CoinGlass",
+          "reason": "COINGLASS_API_KEY not configured"
+        },
+        "large_orders": {
+          "available": false,
+          "provider": "CoinGlass",
+          "reason": "COINGLASS_API_KEY not configured"
+        },
+        "smart_money": {
+          "available": false,
+          "provider": "Nansen",
+          "reason": "NANSEN_API_KEY not configured; no Smart Money wallet value inferred"
+        },
+        "explanation": "4H compression/base/flow/turn detected before expansion, then checked against closed 15m order flow and liquidity. Extended prices are rejected rather than chased.",
+        "liquidity_sweep": {
+          "available": true,
+          "type": "NONE",
+          "severity": "LOW",
+          "trap_score": 16,
+          "score_meaning": "Evidence strength, not reversal probability",
+          "liquidity_level": 0.0337,
+          "distance_pct": 0.597,
+          "momentum_30m_pct": 0.0,
+          "taker_buy_ratio": 0.49346,
+          "taker_acceleration_pp": 32.5053,
+          "upper_wick_ratio": 0.0,
+          "volume_ratio": 1.2246,
+          "evidence": [
+            "weak taker-buy participation"
+          ],
+          "captured_at": "2026-12-17T00:43:10.143Z"
+        },
+        "whale_divergence": {
+          "available": true,
+          "type": "NONE",
+          "strength": 0,
+          "wallet_confirmed": false,
+          "sources": [
+            "Binance order flow"
+          ],
+          "evidence": [],
+          "note": "No multi-source whale/flow divergence confirmed at forecast creation."
+        },
+        "whale_arrival_radar": {
+          "available": false,
+          "reason": "No fresh public on-chain whale snapshot within 45 minutes"
+        }
+      },
+      "rank": 4,
+      "day": "2026-12-17",
+      "current": 0.0335,
+      "stage": "ARMED",
+      "trigger": 0.0319,
+      "entry_zone": [
+        0.03168357142857143,
+        0.032404999999999996
+      ],
+      "pre_move": {
+        "side": "SHORT",
+        "stage": "ARMED",
+        "score": 75,
+        "raw_score": 75,
+        "reasons": [
+          "ATR compression 0.76",
+          "tight 4H base",
+          "negative money flow",
+          "near trigger"
+        ],
+        "distance_atr": 1.1089108910891112,
+        "live_distance_atr": -1.03960396039604,
+        "live_change_24h": 1.197604790419149,
+        "extended": false,
+        "base_quality": true,
+        "flow_evidence": true,
+        "directional_repair": true,
+        "watch_price": 0.0334,
+        "closed_price": 0.0335,
+        "trigger": 0.0319,
+        "entry_low": 0.03168357142857143,
+        "entry_high": 0.032404999999999996,
+        "invalid": 0.035218571428571425,
+        "tp1": 0.027282857142857143,
+        "tp2": 0.023473714285714285,
+        "atr": 0.0014428571428571435,
+        "atr_ratio": 0.7593984962406021,
+        "bb_width": 27.975705103056775,
+        "bb_ratio": 1.3398287859622733,
+        "range_high": 0.0426,
+        "range_low": 0.0319,
+        "range_atr": 7.4158415841584135,
+        "rsi_4h": 37.610100202211285,
+        "rsi_delta_3": 2.826894187806559,
+        "cmf_4h": -0.2099143134589332,
+        "taker_buy_ratio": 0.4841797469238342,
+        "volume_build": 0.7660331706491867,
+        "momentum_4h_pct": 0.0
+      },
+      "high": 0.0335,
+      "low": 0.0334,
+      "best_move": -0.0,
+      "worst_move": -0.299401197604799,
+      "final_move": null,
+      "end_reason": null,
+      "tp1_hit_at": null,
+      "tp2_hit_at": null,
+      "ended_at": null,
+      "proof_commit": null,
+      "proof_verified_at": null,
+      "quality": {
+        "count": 7,
+        "required": 6,
+        "volume_ratio": 0.766,
+        "quote_volume_usdt": 2864635.26,
+        "atr_pct": 4.3199,
+        "rsi_15m": 53.47,
+        "candle_confirmed": false,
+        "trend_15m": "PRE_MOVE",
+        "trend_1h": "PRE_MOVE",
+        "rr": 2.7000000000000006,
+        "momentum_15m_pct": 0.0,
+        "stage": "ARMED",
+        "rsi_4h": 37.610100202211285,
+        "atr_ratio": 0.7593984962406021,
+        "bb_ratio": 1.3398287859622733,
+        "cmf_4h": -0.2099143134589332,
+        "taker_buy_ratio": 0.4841797469238342,
+        "distance_to_trigger_atr": 1.1089108910891112,
+        "anti_chase_extended": false
+      },
+      "opened_at": "2026-12-17T00:43:08.821Z",
+      "status_history": [
+        {
+          "event": "SIGNAL_OPENED",
+          "at": "2026-12-17T00:43:08.821Z",
+          "status": "ACTIVE"
+        }
+      ],
+      "last_checked_at": "2026-12-17T00:43:59.999Z"
+    },
+    {
+      "forecast_id": "2026-12-17-QNTUSDT",
+      "source": "central-v17-pre-move",
+      "method": "V17.0 4H Pre-Move Confluence / accumulation + compression + flow + momentum turn + anti-chase",
+      "symbol": "QNTUSDT",
+      "side": "SHORT",
+      "created_at": "2026-12-17T00:43:08.821Z",
+      "entry": 111.88,
+      "tp1": 105.08328571428572,
+      "tp2": 99.6459142857143,
+      "sl": 116.41114285714285,
+      "status": "ACTIVE",
+      "score": 90,
+      "predictive": {
+        "model_version": "V17.0 Pre-Move Confluence",
+        "score": 74.5,
+        "coverage_pct": 70.0,
+        "grade": "B",
+        "order_flow": {
+          "available": true,
+          "provider": "Binance closed 15m klines",
+          "taker_buy_ratio": 0.46422,
+          "cvd_proxy_pct": -7.1569,
+          "taker_ratio_acceleration_pp": 0.9432,
+          "alignment": "ALIGNED",
+          "score": 52.5
+        },
+        "liquidity_proxy": {
+          "available": true,
+          "provider": "Binance swing-liquidity proxy",
+          "target_price": 108.67,
+          "distance_pct": 2.8691,
+          "atr_distance": 0.954,
+          "alignment": "AHEAD",
+          "score": 80.0,
+          "note": "Swing-liquidity proxy; not a liquidation heatmap."
+        },
+        "liquidation_map": {
+          "available": false,
+          "provider": "CoinGlass",
+          "reason": "COINGLASS_API_KEY not configured"
+        },
+        "large_orders": {
+          "available": false,
+          "provider": "CoinGlass",
+          "reason": "COINGLASS_API_KEY not configured"
+        },
+        "smart_money": {
+          "available": false,
+          "provider": "Nansen",
+          "reason": "NANSEN_API_KEY not configured; no Smart Money wallet value inferred"
+        },
+        "explanation": "4H compression/base/flow/turn detected before expansion, then checked against closed 15m order flow and liquidity. Extended prices are rejected rather than chased.",
+        "liquidity_sweep": {
+          "available": true,
+          "type": "NONE",
+          "severity": "LOW",
+          "trap_score": 36,
+          "score_meaning": "Evidence strength, not reversal probability",
+          "liquidity_level": 112.95,
+          "distance_pct": 0.9383,
+          "momentum_30m_pct": -0.5156,
+          "taker_buy_ratio": 0.39514,
+          "taker_acceleration_pp": -2.1615,
+          "upper_wick_ratio": 0.05,
+          "volume_ratio": 0.5436,
+          "evidence": [
+            "weak taker-buy participation",
+            "aggressive buying decelerating",
+            "15m structure not strongly bullish"
+          ],
+          "captured_at": "2026-12-17T00:43:11.338Z"
+        },
+        "whale_divergence": {
+          "available": true,
+          "type": "NONE",
+          "strength": 0,
+          "wallet_confirmed": false,
+          "sources": [
+            "Binance order flow"
+          ],
+          "evidence": [],
+          "note": "No multi-source whale/flow divergence confirmed at forecast creation."
+        },
+        "whale_arrival_radar": {
+          "available": false,
+          "reason": "No fresh public on-chain whale snapshot within 45 minutes"
+        }
+      },
+      "rank": 3,
+      "day": "2026-12-17",
+      "current": 111.98,
+      "stage": "ARMED",
+      "trigger": 108.67,
+      "entry_zone": [
+        108.16514285714285,
+        109.848
+      ],
+      "pre_move": {
+        "side": "SHORT",
+        "stage": "ARMED",
+        "score": 90,
+        "raw_score": 90,
+        "reasons": [
+          "ATR contraction 0.78",
+          "BB compression 9.09%",
+          "tight 4H base",
+          "negative money flow",
+          "near trigger"
+        ],
+        "distance_atr": 1.1587436332767378,
+        "live_distance_atr": -0.9537351443123921,
+        "live_change_24h": 1.850196639256363,
+        "extended": false,
+        "base_quality": true,
+        "flow_evidence": true,
+        "directional_repair": true,
+        "watch_price": 111.88,
+        "closed_price": 112.57,
+        "trigger": 108.67,
+        "entry_low": 108.16514285714285,
+        "entry_high": 109.848,
+        "invalid": 116.41114285714285,
+        "tp1": 97.89971428571428,
+        "tp2": 89.01422857142856,
+        "atr": 3.365714285714285,
+        "atr_ratio": 0.7806494367130544,
+        "bb_width": 9.087260212046072,
+        "bb_ratio": 0.757251087419805,
+        "range_high": 132.85,
+        "range_low": 108.67,
+        "range_atr": 7.1842105263157885,
+        "rsi_4h": 44.615691884684104,
+        "rsi_delta_3": 2.7183475654999185,
+        "cmf_4h": -0.14096336687404254,
+        "taker_buy_ratio": 0.48584900756835925,
+        "volume_build": 1.0041423725035408,
+        "momentum_4h_pct": -0.3011247896554825
+      },
+      "high": 111.98,
+      "low": 111.88,
+      "best_move": -0.0,
+      "worst_move": -0.08938148015731902,
+      "final_move": null,
+      "end_reason": null,
+      "tp1_hit_at": null,
+      "tp2_hit_at": null,
+      "ended_at": null,
+      "proof_commit": null,
+      "proof_verified_at": null,
+      "quality": {
+        "count": 7,
+        "required": 6,
+        "volume_ratio": 1.0041,
+        "quote_volume_usdt": 3865453.38,
+        "atr_pct": 3.0083,
+        "rsi_15m": 59.37,
+        "candle_confirmed": false,
+        "trend_15m": "PRE_MOVE",
+        "trend_1h": "PRE_MOVE",
+        "rr": 2.6999999999999984,
+        "momentum_15m_pct": -0.0714,
+        "stage": "ARMED",
+        "rsi_4h": 44.615691884684104,
+        "atr_ratio": 0.7806494367130544,
+        "bb_ratio": 0.757251087419805,
+        "cmf_4h": -0.14096336687404254,
+        "taker_buy_ratio": 0.48584900756835925,
+        "distance_to_trigger_atr": 1.1587436332767378,
+        "anti_chase_extended": false
+      },
+      "opened_at": "2026-12-17T00:43:08.821Z",
+      "status_history": [
+        {
+          "event": "SIGNAL_OPENED",
+          "at": "2026-12-17T00:43:08.821Z",
+          "status": "ACTIVE"
+        }
+      ],
+      "last_checked_at": "2026-12-17T00:43:59.999Z"
+    },
+    {
+      "forecast_id": "2026-12-17-币安人生USDT",
+      "source": "central-v17-pre-move",
+      "method": "V17.0 4H Pre-Move Confluence / accumulation + compression + flow + momentum turn + anti-chase",
+      "symbol": "币安人生USDT",
+      "side": "LONG",
+      "created_at": "2026-12-17T00:43:08.821Z",
+      "entry": 0.4804,
+      "tp1": 0.5059589285714284,
+      "tp2": 0.5264060714285712,
+      "sl": 0.46336071428571435,
+      "status": "ACTIVE",
+      "score": 100.0,
+      "predictive": {
+        "model_version": "V17.0 Pre-Move Confluence",
+        "score": 74.6,
+        "coverage_pct": 70.0,
+        "grade": "B",
+        "order_flow": {
+          "available": true,
+          "provider": "Binance closed 15m klines",
+          "taker_buy_ratio": 0.36367,
+          "cvd_proxy_pct": -27.2653,
+          "taker_ratio_acceleration_pp": 13.4041,
+          "alignment": "CONFLICTING",
+          "score": 50.0
+        },
+        "liquidity_proxy": {
+          "available": true,
+          "provider": "Binance swing-liquidity proxy",
+          "target_price": 0.5099,
+          "distance_pct": 6.1407,
+          "atr_distance": 2.394,
+          "alignment": "AHEAD",
+          "score": 65.0,
+          "note": "Swing-liquidity proxy; not a liquidation heatmap."
+        },
+        "liquidation_map": {
+          "available": false,
+          "provider": "CoinGlass",
+          "reason": "COINGLASS_API_KEY not configured"
+        },
+        "large_orders": {
+          "available": false,
+          "provider": "CoinGlass",
+          "reason": "COINGLASS_API_KEY not configured"
+        },
+        "smart_money": {
+          "available": false,
+          "provider": "Nansen",
+          "reason": "NANSEN_API_KEY not configured; no Smart Money wallet value inferred"
+        },
+        "explanation": "4H compression/base/flow/turn detected before expansion, then checked against closed 15m order flow and liquidity. Extended prices are rejected rather than chased.",
+        "liquidity_sweep": {
+          "available": true,
+          "type": "NONE",
+          "severity": "LOW",
+          "trap_score": 24,
+          "score_meaning": "Evidence strength, not reversal probability",
+          "liquidity_level": 0.4831,
+          "distance_pct": 0.6458,
+          "momentum_30m_pct": 0.0625,
+          "taker_buy_ratio": 0.42907,
+          "taker_acceleration_pp": 27.576,
+          "upper_wick_ratio": 0.2667,
+          "volume_ratio": 0.4044,
+          "evidence": [
+            "weak taker-buy participation",
+            "15m structure not strongly bullish"
+          ],
+          "captured_at": "2026-12-17T00:43:12.555Z"
+        },
+        "whale_divergence": {
+          "available": true,
+          "type": "NONE",
+          "strength": 0,
+          "wallet_confirmed": false,
+          "sources": [
+            "Binance order flow"
+          ],
+          "evidence": [],
+          "note": "No multi-source whale/flow divergence confirmed at forecast creation."
+        },
+        "whale_arrival_radar": {
+          "available": false,
+          "reason": "No fresh public on-chain whale snapshot within 45 minutes"
+        }
+      },
+      "rank": 2,
+      "day": "2026-12-17",
+      "current": 0.4807,
+      "stage": "ARMED",
+      "trigger": 0.4917,
+      "entry_zone": [
+        0.48738750000000003,
+        0.4935482142857143
+      ],
+      "pre_move": {
+        "side": "LONG",
+        "stage": "ARMED",
+        "score": 100.0,
+        "raw_score": 100.0,
+        "reasons": [
+          "BB compression 4.09%",
+          "tight 4H base",
+          "momentum turning up",
+          "positive money flow",
+          "taker buy pressure",
+          "near trigger"
+        ],
+        "distance_atr": 0.8278260869565257,
+        "live_distance_atr": -0.9171014492753655,
+        "live_change_24h": 0.14592453616844026,
+        "extended": false,
+        "base_quality": true,
+        "flow_evidence": true,
+        "directional_repair": true,
+        "watch_price": 0.4804,
+        "closed_price": 0.4815,
+        "trigger": 0.4917,
+        "entry_low": 0.48738750000000003,
+        "entry_high": 0.4935482142857143,
+        "invalid": 0.46336071428571435,
+        "tp1": 0.5311285714285714,
+        "tp2": 0.5636571428571429,
+        "atr": 0.012321428571428563,
+        "atr_ratio": 1.272123893805308,
+        "bb_width": 4.091964755059382,
+        "bb_ratio": 0.6098293031819553,
+        "range_high": 0.4917,
+        "range_low": 0.4602,
+        "range_atr": 2.5565217391304387,
+        "rsi_4h": 51.22252768868374,
+        "rsi_delta_3": 4.139931863966218,
+        "cmf_4h": 0.16338898408982216,
+        "taker_buy_ratio": 0.6115751882748378,
+        "volume_build": 0.4570437008162185,
+        "momentum_4h_pct": 1.1554621848739455
+      },
+      "high": 0.4808,
+      "low": 0.4804,
+      "best_move": 0.0832639467110765,
+      "worst_move": 0.0,
+      "final_move": null,
+      "end_reason": null,
+      "tp1_hit_at": null,
+      "tp2_hit_at": null,
+      "ended_at": null,
+      "proof_commit": null,
+      "proof_verified_at": null,
+      "quality": {
+        "count": 7,
+        "required": 6,
+        "volume_ratio": 0.457,
+        "quote_volume_usdt": 8356889.49,
+        "atr_pct": 2.5648,
+        "rsi_15m": 46.67,
+        "candle_confirmed": false,
+        "trend_15m": "PRE_MOVE",
+        "trend_1h": "PRE_MOVE",
+        "rr": 2.6999999999999984,
+        "momentum_15m_pct": -0.249,
+        "stage": "ARMED",
+        "rsi_4h": 51.22252768868374,
+        "atr_ratio": 1.272123893805308,
+        "bb_ratio": 0.6098293031819553,
+        "cmf_4h": 0.16338898408982216,
+        "taker_buy_ratio": 0.6115751882748378,
+        "distance_to_trigger_atr": 0.8278260869565257,
+        "anti_chase_extended": false
+      },
+      "opened_at": "2026-12-17T00:43:08.821Z",
+      "status_history": [
+        {
+          "event": "SIGNAL_OPENED",
+          "at": "2026-12-17T00:43:08.821Z",
+          "status": "ACTIVE"
+        }
+      ],
+      "last_checked_at": "2026-12-17T00:43:59.999Z"
+    },
+    {
+      "forecast_id": "2026-12-17-WLFIUSDT",
+      "source": "central-v17-pre-move",
+      "method": "V17.0 4H Pre-Move Confluence / accumulation + compression + flow + momentum turn + anti-chase",
+      "symbol": "WLFIUSDT",
+      "side": "SHORT",
+      "created_at": "2026-12-17T00:43:08.821Z",
+      "entry": 0.0063,
+      "tp1": 0.005914285714285715,
+      "tp2": 0.005605714285714287,
+      "sl": 0.006557142857142857,
+      "status": "ACTIVE",
+      "score": 78,
+      "predictive": {
+        "model_version": "V17.0 Pre-Move Confluence",
+        "score": 79.2,
+        "coverage_pct": 70.0,
+        "grade": "A",
+        "order_flow": {
+          "available": true,
+          "provider": "Binance closed 15m klines",
+          "taker_buy_ratio": 0.10984,
+          "cvd_proxy_pct": -78.032,
+          "taker_ratio_acceleration_pp": 2.4892,
+          "alignment": "ALIGNED",
+          "score": 89.2
+        },
+        "liquidity_proxy": {
+          "available": true,
+          "provider": "Binance swing-liquidity proxy",
+          "target_price": 0.006,
+          "distance_pct": 4.7619,
+          "atr_distance": 1.05,
+          "alignment": "AHEAD",
+          "score": 65.0,
+          "note": "Swing-liquidity proxy; not a liquidation heatmap."
+        },
+        "liquidation_map": {
+          "available": false,
+          "provider": "CoinGlass",
+          "reason": "COINGLASS_API_KEY not configured"
+        },
+        "large_orders": {
+          "available": false,
+          "provider": "CoinGlass",
+          "reason": "COINGLASS_API_KEY not configured"
+        },
+        "smart_money": {
+          "available": false,
+          "provider": "Nansen",
+          "reason": "NANSEN_API_KEY not configured; no Smart Money wallet value inferred"
+        },
+        "explanation": "4H compression/base/flow/turn detected before expansion, then checked against closed 15m order flow and liquidity. Extended prices are rejected rather than chased.",
+        "liquidity_sweep": {
+          "available": true,
+          "type": "NONE",
+          "severity": "LOW",
+          "trap_score": 24,
+          "score_meaning": "Evidence strength, not reversal probability",
+          "liquidity_level": 0.0063,
+          "distance_pct": 0.0,
+          "momentum_30m_pct": 0.0,
+          "taker_buy_ratio": 0.12819,
+          "taker_acceleration_pp": 82.3389,
+          "upper_wick_ratio": 0.0,
+          "volume_ratio": 0.1261,
+          "evidence": [
+            "weak taker-buy participation",
+            "15m structure not strongly bullish"
+          ],
+          "captured_at": "2026-12-17T00:43:13.751Z"
+        },
+        "whale_divergence": {
+          "available": true,
+          "type": "NONE",
+          "strength": 0,
+          "wallet_confirmed": false,
+          "sources": [
+            "Binance order flow"
+          ],
+          "evidence": [],
+          "note": "No multi-source whale/flow divergence confirmed at forecast creation."
+        },
+        "whale_arrival_radar": {
+          "available": false,
+          "reason": "No fresh public on-chain whale snapshot within 45 minutes"
+        }
+      },
+      "rank": 1,
+      "day": "2026-12-17",
+      "current": 0.0063,
+      "stage": "ARMED",
+      "trigger": 0.006,
+      "entry_zone": [
+        0.005957142857142857,
+        0.0061
+      ],
+      "pre_move": {
+        "side": "SHORT",
+        "stage": "ARMED",
+        "score": 78,
+        "raw_score": 78,
+        "reasons": [
+          "ATR contraction 0.84",
+          "BB contraction 13.77%",
+          "tight 4H base",
+          "negative money flow",
+          "near trigger"
+        ],
+        "distance_atr": 1.0500000000000005,
+        "live_distance_atr": -1.0500000000000005,
+        "live_change_24h": -3.1746031746031744,
+        "extended": false,
+        "base_quality": true,
+        "flow_evidence": true,
+        "directional_repair": true,
+        "watch_price": 0.0063,
+        "closed_price": 0.0063,
+        "trigger": 0.006,
+        "entry_low": 0.005957142857142857,
+        "entry_high": 0.0061,
+        "invalid": 0.006557142857142857,
+        "tp1": 0.005235714285714285,
+        "tp2": 0.0046014285714285705,
+        "atr": 0.0002857142857142855,
+        "atr_ratio": 0.8421052631578941,
+        "bb_width": 13.77217096130412,
+        "bb_ratio": 0.8084641975689967,
+        "range_high": 0.0071,
+        "range_low": 0.006,
+        "range_atr": 3.8500000000000036,
+        "rsi_4h": 46.85021654740109,
+        "rsi_delta_3": 7.4680243855508905,
+        "cmf_4h": -0.06427909896713506,
+        "taker_buy_ratio": 0.4818879877966252,
+        "volume_build": 0.7310980384623345,
+        "momentum_4h_pct": 3.2786885245901676
+      },
+      "high": 0.0063,
+      "low": 0.0063,
+      "best_move": -0.0,
+      "worst_move": -0.0,
+      "final_move": null,
+      "end_reason": null,
+      "tp1_hit_at": null,
+      "tp2_hit_at": null,
+      "ended_at": null,
+      "proof_commit": null,
+      "proof_verified_at": null,
+      "quality": {
+        "count": 7,
+        "required": 6,
+        "volume_ratio": 0.7311,
+        "quote_volume_usdt": 1939266.89,
+        "atr_pct": 4.5351,
+        "rsi_15m": 49.02,
+        "candle_confirmed": false,
+        "trend_15m": "PRE_MOVE",
+        "trend_1h": "PRE_MOVE",
+        "rr": 2.6999999999999993,
+        "momentum_15m_pct": -1.5873,
+        "stage": "ARMED",
+        "rsi_4h": 46.85021654740109,
+        "atr_ratio": 0.8421052631578941,
+        "bb_ratio": 0.8084641975689967,
+        "cmf_4h": -0.06427909896713506,
+        "taker_buy_ratio": 0.4818879877966252,
+        "distance_to_trigger_atr": 1.0500000000000005,
+        "anti_chase_extended": false
+      },
+      "opened_at": "2026-12-17T00:43:08.821Z",
+      "status_history": [
+        {
+          "event": "SIGNAL_OPENED",
+          "at": "2026-12-17T00:43:08.821Z",
+          "status": "ACTIVE"
+        }
+      ],
+      "last_checked_at": "2026-12-17T00:43:59.999Z"
+    },
     {
       "forecast_id": "2026-12-16-SOLUSDT",
       "source": "central-v17-pre-move",
@@ -99,7 +819,7 @@
       },
       "rank": 5,
       "day": "2026-12-16",
-      "current": 53.88,
+      "current": 54.5,
       "stage": "ARMED",
       "trigger": 54.62,
       "entry_zone": [
@@ -188,7 +908,7 @@
           "status": "ACTIVE"
         }
       ],
-      "last_checked_at": "2026-12-16T18:50:59.999Z"
+      "last_checked_at": "2026-12-17T00:43:59.999Z"
     },
     {
       "forecast_id": "2026-12-16-WLFIUSDT",
@@ -370,7 +1090,7 @@
           "status": "ACTIVE"
         }
       ],
-      "last_checked_at": "2026-12-16T18:50:59.999Z"
+      "last_checked_at": "2026-12-17T00:43:59.999Z"
     },
     {
       "forecast_id": "2026-12-16-DRAMBUSDT",
@@ -660,7 +1380,7 @@
       },
       "rank": 2,
       "day": "2026-12-16",
-      "current": 84.5,
+      "current": 87.58,
       "stage": "ARMED",
       "trigger": 84.51,
       "entry_zone": [
@@ -708,10 +1428,10 @@
         "volume_build": 0.47790937964160074,
         "momentum_4h_pct": 0.13772523814989945
       },
-      "high": 87.04,
+      "high": 87.65,
       "low": 83.16,
       "best_move": 4.25972829841124,
-      "worst_move": -0.20723002532812207,
+      "worst_move": -0.9095095556067306,
       "final_move": null,
       "end_reason": null,
       "tp1_hit_at": "2026-12-16T18:18:59.999Z",
@@ -753,7 +1473,7 @@
           "status": "TP1 HIT"
         }
       ],
-      "last_checked_at": "2026-12-16T18:50:59.999Z"
+      "last_checked_at": "2026-12-17T00:43:59.999Z"
     },
     {
       "forecast_id": "2026-12-16-QQQBUSDT",
@@ -1638,7 +2358,7 @@
       },
       "rank": 2,
       "day": "2026-12-15",
-      "current": 0.2802,
+      "current": 0.2805,
       "stage": "ARMED",
       "trigger": 0.2797,
       "entry_zone": [
@@ -1733,7 +2453,7 @@
           "status": "TP1 HIT"
         }
       ],
-      "last_checked_at": "2026-12-16T18:50:59.999Z"
+      "last_checked_at": "2026-12-17T00:43:59.999Z"
     },
     {
       "forecast_id": "2026-12-15-JSTUSDT",
@@ -1826,7 +2546,7 @@
       },
       "rank": 1,
       "day": "2026-12-15",
-      "current": 0.15835,
+      "current": 0.1598,
       "stage": "ARMED",
       "trigger": 0.15575,
       "entry_zone": [
@@ -1915,7 +2635,7 @@
           "status": "ACTIVE"
         }
       ],
-      "last_checked_at": "2026-12-16T18:50:59.999Z"
+      "last_checked_at": "2026-12-17T00:43:59.999Z"
     },
     {
       "forecast_id": "2026-12-14-币安人生USDT",
@@ -3393,7 +4113,7 @@
       },
       "rank": 3,
       "day": "2026-12-13",
-      "current": 1.0678,
+      "current": 1.1147,
       "stage": "ARMED",
       "trigger": 1.0985,
       "entry_zone": [
@@ -3488,7 +4208,7 @@
           "status": "TP1 HIT"
         }
       ],
-      "last_checked_at": "2026-12-16T18:50:59.999Z"
+      "last_checked_at": "2026-12-17T00:43:59.999Z"
     },
     {
       "forecast_id": "2026-12-13-HBARUSDT",
@@ -3789,7 +4509,7 @@
       },
       "rank": 1,
       "day": "2026-12-13",
-      "current": 0.2802,
+      "current": 0.2805,
       "stage": "ARMED",
       "trigger": 0.2727,
       "entry_zone": [
@@ -3884,7 +4604,7 @@
           "status": "TP1 HIT"
         }
       ],
-      "last_checked_at": "2026-12-16T18:50:59.999Z"
+      "last_checked_at": "2026-12-17T00:43:59.999Z"
     },
     {
       "forecast_id": "2026-12-12-ERAUSDT",
@@ -5162,7 +5882,7 @@
       },
       "rank": 4,
       "day": "2026-12-11",
-      "current": 0.003125,
+      "current": 0.003176,
       "stage": "ARMED",
       "trigger": 0.003177,
       "entry_zone": [
@@ -5257,7 +5977,7 @@
           "status": "TP1 HIT"
         }
       ],
-      "last_checked_at": "2026-12-16T18:50:59.999Z"
+      "last_checked_at": "2026-12-17T00:43:59.999Z"
     },
     {
       "forecast_id": "2026-12-11-TAOUSDT",
@@ -9284,7 +10004,7 @@
       },
       "rank": 3,
       "day": "2026-12-07",
-      "current": 35.85,
+      "current": 36.57,
       "stage": "ARMED",
       "trigger": 35.44,
       "entry_zone": [
@@ -9379,7 +10099,7 @@
           "status": "TP1 HIT"
         }
       ],
-      "last_checked_at": "2026-12-16T18:50:59.999Z"
+      "last_checked_at": "2026-12-17T00:43:59.999Z"
     },
     {
       "forecast_id": "2026-12-07-MUBUSDT",
