@@ -1,12 +1,41 @@
 {
   "version": 1,
   "model": "DeepRise V13.3 Liquidity Sweep Trap",
-  "generated_at": "2026-12-18T22:44:32.112Z",
+  "generated_at": "2026-12-19T01:45:06.243Z",
   "source": "Binance public market data; closed candles only",
   "scanned_symbols": 20,
   "scan_errors": 0,
   "method_note": "Alerts require rising price into prior-high liquidity plus weakening order flow, or a confirmed high sweep and rejection. trap_score is evidence strength, never a guaranteed reversal probability.",
   "alerts": [
+    {
+      "id": "ZECUSDT-BUY_SIDE_SWEEP_CONFIRMED-1797644399999",
+      "symbol": "ZECUSDT",
+      "type": "BUY_SIDE_SWEEP_CONFIRMED",
+      "severity": "MEDIUM",
+      "trap_score": 74,
+      "score_meaning": "Evidence strength, not reversal probability",
+      "price": 690.1,
+      "liquidity_level": 693.4,
+      "distance_to_liquidity_pct": 0.4782,
+      "momentum_30m_pct": 1.01,
+      "taker_buy_ratio": 0.51785,
+      "taker_acceleration_pp": -26.9999,
+      "upper_wick_ratio": 0.4848,
+      "volume_ratio": 2.4121,
+      "atr_pct": 0.8984,
+      "quote_volume_usdt": 66240791.06,
+      "fifteen_min_strong_bull": true,
+      "reasons": [
+        "High swept prior 5m buy-side liquidity and closed back below it",
+        "Aggressive buying decelerating -27.0pp",
+        "Upper-wick rejection 48% of candle range",
+        "Volume expansion 2.41x"
+      ],
+      "bar_closed_at": "2026-12-19T01:39:59.999Z",
+      "invalidation": "A sustained 5m close above 693.4 with taker-buy recovery above 52% weakens/cancels the trap thesis.",
+      "created_at": "2026-12-19T01:44:52.033Z",
+      "source": "Binance closed 5m + 15m candles"
+    },
     {
       "id": "STRKUSDT-BUY_SIDE_SWEEP_CONFIRMED-1797558299999",
       "symbol": "STRKUSDT",
