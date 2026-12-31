@@ -1,26 +1,27 @@
 {
   "version": "14.7",
-  "generated_at": "2026-12-31T03:51:34.532Z",
+  "generated_at": "2026-12-31T11:54:03.453Z",
   "status": "OK",
   "method": "Binance pre-move order flow + GeckoTerminal public DEX large-wallet trades + optional Nansen labelled Smart Money",
   "score_note": "Arrival/distribution scores measure evidence strength, not future-price probability.",
   "wallet_note": "Unlabelled addresses are public DEX transaction senders; DeepRise does not infer real-world identity.",
   "geckoterminal_call_budget": 8,
   "scanned_symbols": [
-    "NEARUSDT",
-    "BNBUSDT",
-    "BANANAUSDT"
+    "SOLUSDT",
+    "STRKUSDT",
+    "ENAUSDT",
+    "BTCUSDT",
+    "ETHUSDT"
   ],
   "errors": [
-    "REDUSDT: HTTPError: HTTP Error 429: Too Many Requests",
-    "BTCUSDT: HTTPError: HTTP Error 429: Too Many Requests",
-    "STRKUSDT: HTTPError: HTTP Error 429: Too Many Requests"
+    "NEARUSDT: HTTPError: HTTP Error 429: Too Many Requests",
+    "ZECUSDT: HTTPError: HTTP Error 429: Too Many Requests"
   ],
   "nansen_status": {
     "available": false,
     "reason": "NANSEN_API_KEY not configured"
   },
-  "rotation_index": 2,
+  "rotation_index": 4,
   "pool_cache": {
     "SOL": {
       "network": "near",
@@ -1069,6 +1070,51 @@
     }
   },
   "wallet_profiles": {
+    "0x6ab0e8dd7eb6defb53b0ceebda2b00d543d33fa1": {
+      "symbols": [
+        "BTC"
+      ],
+      "last_symbol": "BTC",
+      "last_side": "BUY",
+      "last_seen": "2026-12-31T10:39:35Z",
+      "last_trade_usd": 66456.92
+    },
+    "0xea6294f6d4b231141f04562887a0d06f8df3bd49": {
+      "symbols": [
+        "BTC"
+      ],
+      "last_symbol": "BTC",
+      "last_side": "SELL",
+      "last_seen": "2026-12-31T07:31:35Z",
+      "last_trade_usd": 30923.85
+    },
+    "0x3c3339488d57992bd2496edab4f616e5613f940e": {
+      "symbols": [
+        "BTC"
+      ],
+      "last_symbol": "BTC",
+      "last_side": "BUY",
+      "last_seen": "2026-12-31T07:31:11Z",
+      "last_trade_usd": 27361.95
+    },
+    "0x35bf883b6c456c908d13a4d187744849c7f3b99c": {
+      "symbols": [
+        "BTC"
+      ],
+      "last_symbol": "BTC",
+      "last_side": "SELL",
+      "last_seen": "2026-12-31T07:27:35Z",
+      "last_trade_usd": 42437.02
+    },
+    "0x7a37007cb6c4aeb39e057e0e48e0f8d99e8221ee": {
+      "symbols": [
+        "BTC"
+      ],
+      "last_symbol": "BTC",
+      "last_side": "BUY",
+      "last_seen": "2026-12-31T07:27:35Z",
+      "last_trade_usd": 33745.09
+    },
     "cm1qxynxcmdncfxyy3ifstaj1vbbs4xgcu6vqstxudaz": {
       "symbols": [
         "STRK",
@@ -1477,31 +1523,122 @@
     }
   },
   "coins": {
-    "RLUSDUSDT": {
-      "symbol": "RLUSDUSDT",
-      "base": "RLUSD",
-      "quote_volume_24h": 37741606.83,
-      "change_24h_pct": 0.02,
-      "volume_ratio_15m": 0.14,
-      "taker_buy_ratio": 0.93461,
-      "taker_acceleration_pp": 12.801,
-      "momentum_1h_pct": 0.01,
-      "pre_score": 66.0,
-      "captured_at": "2026-12-30T23:31:00.928Z",
+    "SOLUSDT": {
+      "symbol": "SOLUSDT",
+      "base": "SOL",
+      "quote_volume_24h": 170594229.01,
+      "change_24h_pct": 1.522,
+      "volume_ratio_15m": 1.809,
+      "taker_buy_ratio": 0.67671,
+      "taker_acceleration_pp": 0.115,
+      "momentum_1h_pct": 0.822,
+      "pre_score": 78.4,
+      "captured_at": "2026-12-31T11:54:02.058Z",
       "signal": "NEUTRAL",
-      "arrival_score": 43.7,
-      "distribution_score": 27.7,
+      "arrival_score": 52.0,
+      "distribution_score": 36.0,
+      "score_meaning": "Evidence strength, not probability",
+      "pool": {
+        "network": "near",
+        "pool_address": "nep141:eth-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.omft.near___nep141:sol.omft.near",
+        "token_address": "sol.omft.near",
+        "token_side": "quote",
+        "token_symbol": "SOL",
+        "quote_symbol": "USDC",
+        "reserve_usd": 25353487.46,
+        "pool_name": "USDC / SOL",
+        "updated_at": "2026-12-29T16:45:04.609Z"
+      },
+      "large_trade_threshold_usd": 38030.23,
+      "large_buy_usd_6h": 0,
+      "large_sell_usd_6h": 0,
+      "large_net_usd_6h": 0,
+      "large_buy_ratio": 0.5,
+      "large_trade_count_6h": 0,
+      "largest_trade_usd": 0.0,
+      "unique_large_wallets_6h": 0,
+      "fresh_large_buyers_30m": 0,
+      "repeat_buyers_6h": 0,
+      "rotation_in_30m": 0,
+      "top_buy_wallets": [],
+      "nansen": {
+        "available": false
+      },
+      "evidence": [
+        "CEX taker-buy 68%",
+        "15m volume 1.8x"
+      ]
+    },
+    "STRKUSDT": {
+      "symbol": "STRKUSDT",
+      "base": "STRK",
+      "quote_volume_24h": 66291965.41,
+      "change_24h_pct": 23.366,
+      "volume_ratio_15m": 1.094,
+      "taker_buy_ratio": 0.61615,
+      "taker_acceleration_pp": 8.597,
+      "momentum_1h_pct": 3.846,
+      "pre_score": 67.7,
+      "captured_at": "2026-12-31T11:54:02.362Z",
+      "signal": "NEUTRAL",
+      "arrival_score": 44.9,
+      "distribution_score": 33.5,
       "score_meaning": "Evidence strength, not probability",
       "pool": {
         "network": "solana",
-        "pool_address": "2JrJPZuyCRcJBu2LmuPMJ1fJsFugurhaBERCHe9D2LKq",
-        "token_address": "BiHrJQ4APV5Tt9wyGCPsd57cKB4PM4sC8UHcSMsFEftj",
+        "pool_address": "6RJi2E9ZKgCsYLbjJVnpMYdDx4Mw79DQHzvZw6QdRkDT",
+        "token_address": "HxA8JZmXPYrmX2JTNWSTZRHhYkJAYhWWH4FpnYP463XU",
         "token_side": "base",
-        "token_symbol": "RLUSD",
+        "token_symbol": "STRK",
         "quote_symbol": "USDC",
-        "reserve_usd": 1007986579.36,
-        "pool_name": "RLUSD / USDC",
-        "updated_at": "2026-12-24T17:11:46.998Z"
+        "reserve_usd": 61358096.5,
+        "pool_name": "STRK / USDC",
+        "updated_at": "2026-12-28T07:02:43.705Z"
+      },
+      "large_trade_threshold_usd": 92037.14,
+      "large_buy_usd_6h": 0,
+      "large_sell_usd_6h": 0,
+      "large_net_usd_6h": 0,
+      "large_buy_ratio": 0.5,
+      "large_trade_count_6h": 0,
+      "largest_trade_usd": 0.0,
+      "unique_large_wallets_6h": 0,
+      "fresh_large_buyers_30m": 0,
+      "repeat_buyers_6h": 0,
+      "rotation_in_30m": 0,
+      "top_buy_wallets": [],
+      "nansen": {
+        "available": false
+      },
+      "evidence": [
+        "CEX taker-buy 62%"
+      ]
+    },
+    "ENAUSDT": {
+      "symbol": "ENAUSDT",
+      "base": "ENA",
+      "quote_volume_24h": 36573815.09,
+      "change_24h_pct": 2.309,
+      "volume_ratio_15m": 0.724,
+      "taker_buy_ratio": 0.58356,
+      "taker_acceleration_pp": 8.733,
+      "momentum_1h_pct": 1.101,
+      "pre_score": 61.5,
+      "captured_at": "2026-12-31T11:54:02.676Z",
+      "signal": "NEUTRAL",
+      "arrival_score": 43.6,
+      "distribution_score": 33.6,
+      "score_meaning": "Evidence strength, not probability",
+      "pool": {
+        "network": "solana",
+        "pool_address": "EfZrwReGdpfLgMTJfDTX5YakjdHgKzktA8asXdzWkc3",
+        "token_address": "ENzREZntJnjDeUeKmz3KTDuf6eiNCvnA812LZeTE2vTq",
+        "token_side": "base",
+        "token_symbol": "ENA",
+        "quote_symbol": "USDC",
+        "reserve_usd": 963574396.96,
+        "pool_name": "ENA / USDC",
+        "updated_at": "2026-12-24T22:01:27.391Z"
       },
       "large_trade_threshold_usd": 200000,
       "large_buy_usd_6h": 0,
@@ -1519,36 +1656,101 @@
         "available": false
       },
       "evidence": [
-        "CEX taker-buy 93%"
+        "CEX taker-buy 58%"
       ]
     },
-    "TAOUSDT": {
-      "symbol": "TAOUSDT",
-      "base": "TAO",
-      "quote_volume_24h": 57489193.33,
-      "change_24h_pct": -12.855,
-      "volume_ratio_15m": 0.332,
-      "taker_buy_ratio": 0.52398,
-      "taker_acceleration_pp": 2.709,
-      "momentum_1h_pct": 1.161,
-      "pre_score": 52.6,
-      "captured_at": "2026-12-30T23:31:01.327Z",
+    "BTCUSDT": {
+      "symbol": "BTCUSDT",
+      "base": "BTC",
+      "quote_volume_24h": 1374174260.14,
+      "change_24h_pct": 4.841,
+      "volume_ratio_15m": 0.94,
+      "taker_buy_ratio": 0.57379,
+      "taker_acceleration_pp": -10.852,
+      "momentum_1h_pct": 0.194,
+      "pre_score": 54.8,
+      "captured_at": "2026-12-31T11:54:03.109Z",
       "signal": "NEUTRAL",
-      "arrival_score": 38.1,
-      "distribution_score": 35.2,
+      "arrival_score": 63.2,
+      "distribution_score": 18.2,
       "score_meaning": "Evidence strength, not probability",
       "pool": {
-        "network": "solana",
-        "pool_address": "8EA4X4qBCZQWs7iei1BkfEcRRTZizkR8YpkpqLaBLM4X",
-        "token_address": "AcAmkPV1piWjt4MQZGLUSZ8eyfngcUjpMEbGXe4k2zMr",
+        "network": "eth",
+        "pool_address": "0x56534741cd8b152df6d48adf7ac51f75169a83b2",
+        "token_address": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
         "token_side": "base",
-        "token_symbol": "TAO",
-        "quote_symbol": "USDC",
-        "reserve_usd": 5039964051.98,
-        "pool_name": "TAO / USDC",
-        "updated_at": "2026-12-27T02:16:42.914Z"
+        "token_symbol": "WBTC",
+        "quote_symbol": "USDT",
+        "reserve_usd": 18033808.16,
+        "pool_name": "WBTC / USDT 0.05%",
+        "updated_at": "2026-12-25T16:47:50.024Z"
       },
-      "large_trade_threshold_usd": 200000,
+      "large_trade_threshold_usd": 27050.71,
+      "large_buy_usd_6h": 127563.96,
+      "large_sell_usd_6h": 104030.42,
+      "large_net_usd_6h": 23533.54,
+      "large_buy_ratio": 0.5508,
+      "large_trade_count_6h": 6,
+      "largest_trade_usd": 66456.92,
+      "unique_large_wallets_6h": 5,
+      "fresh_large_buyers_30m": 0,
+      "repeat_buyers_6h": 0,
+      "rotation_in_30m": 0,
+      "top_buy_wallets": [
+        {
+          "address": "0x6ab0e8dd7eb6defb53b0ceebda2b00d543d33fa1",
+          "net_buy_usd": 66456.92,
+          "buy_usd": 66456.92,
+          "sell_usd": 0.0
+        },
+        {
+          "address": "0x7a37007cb6c4aeb39e057e0e48e0f8d99e8221ee",
+          "net_buy_usd": 33745.09,
+          "buy_usd": 33745.09,
+          "sell_usd": 0.0
+        },
+        {
+          "address": "0x3c3339488d57992bd2496edab4f616e5613f940e",
+          "net_buy_usd": 27361.95,
+          "buy_usd": 27361.95,
+          "sell_usd": 0.0
+        }
+      ],
+      "nansen": {
+        "available": false
+      },
+      "evidence": [
+        "large-wallet net buy $23,534",
+        "CEX taker-buy 57%"
+      ]
+    },
+    "ETHUSDT": {
+      "symbol": "ETHUSDT",
+      "base": "ETH",
+      "quote_volume_24h": 516560136.88,
+      "change_24h_pct": 3.759,
+      "volume_ratio_15m": 1.095,
+      "taker_buy_ratio": 0.53794,
+      "taker_acceleration_pp": -9.847,
+      "momentum_1h_pct": 0.451,
+      "pre_score": 54.3,
+      "captured_at": "2026-12-31T11:54:03.414Z",
+      "signal": "NEUTRAL",
+      "arrival_score": 42.8,
+      "distribution_score": 38.2,
+      "score_meaning": "Evidence strength, not probability",
+      "pool": {
+        "network": "near",
+        "pool_address": "nep141:eth-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.omft.near___nep141:eth.omft.near",
+        "token_address": "eth.omft.near",
+        "token_side": "quote",
+        "token_symbol": "ETH",
+        "quote_symbol": "USDC",
+        "reserve_usd": 28388338.13,
+        "pool_name": "USDC / ETH",
+        "updated_at": "2026-12-26T22:52:46.352Z"
+      },
+      "large_trade_threshold_usd": 42582.51,
       "large_buy_usd_6h": 0,
       "large_sell_usd_6h": 0,
       "large_net_usd_6h": 0,
@@ -1564,322 +1766,190 @@
         "available": false
       },
       "evidence": []
-    },
-    "NEARUSDT": {
-      "symbol": "NEARUSDT",
-      "base": "NEAR",
-      "quote_volume_24h": 93276795.24,
-      "change_24h_pct": 19.776,
-      "volume_ratio_15m": 0.925,
-      "taker_buy_ratio": 0.6268,
-      "taker_acceleration_pp": 4.372,
-      "momentum_1h_pct": 1.02,
-      "pre_score": 67.8,
-      "captured_at": "2026-12-31T03:51:32.961Z",
-      "signal": "NEUTRAL",
-      "arrival_score": 47.2,
-      "distribution_score": 32.0,
-      "score_meaning": "Evidence strength, not probability",
-      "pool": {
-        "network": "solana",
-        "pool_address": "FMs1Qf5FDf2RKfaLXJmzHBuHXTUNrKdBUFmGqxDLT1Jk",
-        "token_address": "5is2pWb2zFoAEPV19pEZu22pwjf1VQ3gzArXuXAtFTmY",
-        "token_side": "base",
-        "token_symbol": "NEAR",
-        "quote_symbol": "USDC",
-        "reserve_usd": 496330716.44,
-        "pool_name": "NEAR / USDC",
-        "updated_at": "2026-12-25T09:26:13.125Z"
-      },
-      "large_trade_threshold_usd": 200000,
-      "large_buy_usd_6h": 0,
-      "large_sell_usd_6h": 0,
-      "large_net_usd_6h": 0,
-      "large_buy_ratio": 0.5,
-      "large_trade_count_6h": 0,
-      "largest_trade_usd": 0.0,
-      "unique_large_wallets_6h": 0,
-      "fresh_large_buyers_30m": 0,
-      "repeat_buyers_6h": 0,
-      "rotation_in_30m": 0,
-      "top_buy_wallets": [],
-      "nansen": {
-        "available": false
-      },
-      "evidence": [
-        "CEX taker-buy 63%"
-      ]
-    },
-    "BNBUSDT": {
-      "symbol": "BNBUSDT",
-      "base": "BNB",
-      "quote_volume_24h": 60054489.68,
-      "change_24h_pct": 4.83,
-      "volume_ratio_15m": 0.61,
-      "taker_buy_ratio": 0.70228,
-      "taker_acceleration_pp": 6.895,
-      "momentum_1h_pct": 0.741,
-      "pre_score": 65.3,
-      "captured_at": "2026-12-31T03:51:33.258Z",
-      "signal": "NEUTRAL",
-      "arrival_score": 46.0,
-      "distribution_score": 30.1,
-      "score_meaning": "Evidence strength, not probability",
-      "pool": {
-        "network": "solana",
-        "pool_address": "D9vrqRtSsZKYW5b89B6dwYJE1gZCV4YaSAtqzjz5KPAt",
-        "token_address": "BNBRuH6ARQ6N2En9o4WSZjdyZvozJDd9uMvt23Y8H197",
-        "token_side": "base",
-        "token_symbol": "BNB",
-        "quote_symbol": "USDC",
-        "reserve_usd": 638001544.09,
-        "pool_name": "BNB / USDC",
-        "updated_at": "2026-12-24T09:59:43.186Z"
-      },
-      "large_trade_threshold_usd": 200000,
-      "large_buy_usd_6h": 0,
-      "large_sell_usd_6h": 0,
-      "large_net_usd_6h": 0,
-      "large_buy_ratio": 0.5,
-      "large_trade_count_6h": 0,
-      "largest_trade_usd": 0.0,
-      "unique_large_wallets_6h": 0,
-      "fresh_large_buyers_30m": 0,
-      "repeat_buyers_6h": 0,
-      "rotation_in_30m": 0,
-      "top_buy_wallets": [],
-      "nansen": {
-        "available": false
-      },
-      "evidence": [
-        "CEX taker-buy 70%"
-      ]
-    },
-    "BANANAUSDT": {
-      "symbol": "BANANAUSDT",
-      "base": "BANANA",
-      "quote_volume_24h": 46201800.61,
-      "change_24h_pct": -2.26,
-      "volume_ratio_15m": 1.31,
-      "taker_buy_ratio": 0.55238,
-      "taker_acceleration_pp": 6.33,
-      "momentum_1h_pct": 3.256,
-      "pre_score": 62.4,
-      "captured_at": "2026-12-31T03:51:34.011Z",
-      "signal": "NEUTRAL",
-      "arrival_score": 43.9,
-      "distribution_score": 38.4,
-      "score_meaning": "Evidence strength, not probability",
-      "pool": {
-        "network": "solana",
-        "pool_address": "EMcFCeyKEm3FXqMGkNwXod2BbeNxd3Lks2v7H3bzQB4g",
-        "token_address": "GhtxgBywZcnNUaz2sK62iSLTMbDFNsPrPge2WxqW72rE",
-        "token_side": "base",
-        "token_symbol": "BANANA",
-        "quote_symbol": "USDC",
-        "reserve_usd": 95076899.41,
-        "pool_name": "BANANA / USDC",
-        "updated_at": "2026-12-31T03:51:33.732Z"
-      },
-      "large_trade_threshold_usd": 142615.35,
-      "large_buy_usd_6h": 150483.05,
-      "large_sell_usd_6h": 150403.09,
-      "large_net_usd_6h": 79.97,
-      "large_buy_ratio": 0.5001,
-      "large_trade_count_6h": 2,
-      "largest_trade_usd": 150483.05,
-      "unique_large_wallets_6h": 1,
-      "fresh_large_buyers_30m": 0,
-      "repeat_buyers_6h": 0,
-      "rotation_in_30m": 0,
-      "top_buy_wallets": [
-        {
-          "address": "cm1qxynxcmdncfxyy3ifstaj1vbbs4xgcu6vqstxudaz",
-          "net_buy_usd": 79.97,
-          "buy_usd": 150483.05,
-          "sell_usd": 150403.09
-        }
-      ],
-      "nansen": {
-        "available": false
-      },
-      "evidence": [
-        "large-wallet net buy $80",
-        "CEX taker-buy 55%",
-        "15m volume 1.3x"
-      ]
     }
   },
   "leaders": [
     {
-      "symbol": "NEARUSDT",
-      "base": "NEAR",
-      "quote_volume_24h": 93276795.24,
-      "change_24h_pct": 19.776,
-      "volume_ratio_15m": 0.925,
-      "taker_buy_ratio": 0.6268,
-      "taker_acceleration_pp": 4.372,
-      "momentum_1h_pct": 1.02,
-      "pre_score": 67.8,
-      "captured_at": "2026-12-31T03:51:32.961Z",
+      "symbol": "BTCUSDT",
+      "base": "BTC",
+      "quote_volume_24h": 1374174260.14,
+      "change_24h_pct": 4.841,
+      "volume_ratio_15m": 0.94,
+      "taker_buy_ratio": 0.57379,
+      "taker_acceleration_pp": -10.852,
+      "momentum_1h_pct": 0.194,
+      "pre_score": 54.8,
+      "captured_at": "2026-12-31T11:54:03.109Z",
       "signal": "NEUTRAL",
-      "arrival_score": 47.2,
-      "distribution_score": 32.0,
+      "arrival_score": 63.2,
+      "distribution_score": 18.2,
       "score_meaning": "Evidence strength, not probability",
       "pool": {
-        "network": "solana",
-        "pool_address": "FMs1Qf5FDf2RKfaLXJmzHBuHXTUNrKdBUFmGqxDLT1Jk",
-        "token_address": "5is2pWb2zFoAEPV19pEZu22pwjf1VQ3gzArXuXAtFTmY",
+        "network": "eth",
+        "pool_address": "0x56534741cd8b152df6d48adf7ac51f75169a83b2",
+        "token_address": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
         "token_side": "base",
-        "token_symbol": "NEAR",
-        "quote_symbol": "USDC",
-        "reserve_usd": 496330716.44,
-        "pool_name": "NEAR / USDC",
-        "updated_at": "2026-12-25T09:26:13.125Z"
+        "token_symbol": "WBTC",
+        "quote_symbol": "USDT",
+        "reserve_usd": 18033808.16,
+        "pool_name": "WBTC / USDT 0.05%",
+        "updated_at": "2026-12-25T16:47:50.024Z"
       },
-      "large_trade_threshold_usd": 200000,
-      "large_buy_usd_6h": 0,
-      "large_sell_usd_6h": 0,
-      "large_net_usd_6h": 0,
-      "large_buy_ratio": 0.5,
-      "large_trade_count_6h": 0,
-      "largest_trade_usd": 0.0,
-      "unique_large_wallets_6h": 0,
-      "fresh_large_buyers_30m": 0,
-      "repeat_buyers_6h": 0,
-      "rotation_in_30m": 0,
-      "top_buy_wallets": [],
-      "nansen": {
-        "available": false
-      },
-      "evidence": [
-        "CEX taker-buy 63%"
-      ]
-    },
-    {
-      "symbol": "BNBUSDT",
-      "base": "BNB",
-      "quote_volume_24h": 60054489.68,
-      "change_24h_pct": 4.83,
-      "volume_ratio_15m": 0.61,
-      "taker_buy_ratio": 0.70228,
-      "taker_acceleration_pp": 6.895,
-      "momentum_1h_pct": 0.741,
-      "pre_score": 65.3,
-      "captured_at": "2026-12-31T03:51:33.258Z",
-      "signal": "NEUTRAL",
-      "arrival_score": 46.0,
-      "distribution_score": 30.1,
-      "score_meaning": "Evidence strength, not probability",
-      "pool": {
-        "network": "solana",
-        "pool_address": "D9vrqRtSsZKYW5b89B6dwYJE1gZCV4YaSAtqzjz5KPAt",
-        "token_address": "BNBRuH6ARQ6N2En9o4WSZjdyZvozJDd9uMvt23Y8H197",
-        "token_side": "base",
-        "token_symbol": "BNB",
-        "quote_symbol": "USDC",
-        "reserve_usd": 638001544.09,
-        "pool_name": "BNB / USDC",
-        "updated_at": "2026-12-24T09:59:43.186Z"
-      },
-      "large_trade_threshold_usd": 200000,
-      "large_buy_usd_6h": 0,
-      "large_sell_usd_6h": 0,
-      "large_net_usd_6h": 0,
-      "large_buy_ratio": 0.5,
-      "large_trade_count_6h": 0,
-      "largest_trade_usd": 0.0,
-      "unique_large_wallets_6h": 0,
-      "fresh_large_buyers_30m": 0,
-      "repeat_buyers_6h": 0,
-      "rotation_in_30m": 0,
-      "top_buy_wallets": [],
-      "nansen": {
-        "available": false
-      },
-      "evidence": [
-        "CEX taker-buy 70%"
-      ]
-    },
-    {
-      "symbol": "BANANAUSDT",
-      "base": "BANANA",
-      "quote_volume_24h": 46201800.61,
-      "change_24h_pct": -2.26,
-      "volume_ratio_15m": 1.31,
-      "taker_buy_ratio": 0.55238,
-      "taker_acceleration_pp": 6.33,
-      "momentum_1h_pct": 3.256,
-      "pre_score": 62.4,
-      "captured_at": "2026-12-31T03:51:34.011Z",
-      "signal": "NEUTRAL",
-      "arrival_score": 43.9,
-      "distribution_score": 38.4,
-      "score_meaning": "Evidence strength, not probability",
-      "pool": {
-        "network": "solana",
-        "pool_address": "EMcFCeyKEm3FXqMGkNwXod2BbeNxd3Lks2v7H3bzQB4g",
-        "token_address": "GhtxgBywZcnNUaz2sK62iSLTMbDFNsPrPge2WxqW72rE",
-        "token_side": "base",
-        "token_symbol": "BANANA",
-        "quote_symbol": "USDC",
-        "reserve_usd": 95076899.41,
-        "pool_name": "BANANA / USDC",
-        "updated_at": "2026-12-31T03:51:33.732Z"
-      },
-      "large_trade_threshold_usd": 142615.35,
-      "large_buy_usd_6h": 150483.05,
-      "large_sell_usd_6h": 150403.09,
-      "large_net_usd_6h": 79.97,
-      "large_buy_ratio": 0.5001,
-      "large_trade_count_6h": 2,
-      "largest_trade_usd": 150483.05,
-      "unique_large_wallets_6h": 1,
+      "large_trade_threshold_usd": 27050.71,
+      "large_buy_usd_6h": 127563.96,
+      "large_sell_usd_6h": 104030.42,
+      "large_net_usd_6h": 23533.54,
+      "large_buy_ratio": 0.5508,
+      "large_trade_count_6h": 6,
+      "largest_trade_usd": 66456.92,
+      "unique_large_wallets_6h": 5,
       "fresh_large_buyers_30m": 0,
       "repeat_buyers_6h": 0,
       "rotation_in_30m": 0,
       "top_buy_wallets": [
         {
-          "address": "cm1qxynxcmdncfxyy3ifstaj1vbbs4xgcu6vqstxudaz",
-          "net_buy_usd": 79.97,
-          "buy_usd": 150483.05,
-          "sell_usd": 150403.09
+          "address": "0x6ab0e8dd7eb6defb53b0ceebda2b00d543d33fa1",
+          "net_buy_usd": 66456.92,
+          "buy_usd": 66456.92,
+          "sell_usd": 0.0
+        },
+        {
+          "address": "0x7a37007cb6c4aeb39e057e0e48e0f8d99e8221ee",
+          "net_buy_usd": 33745.09,
+          "buy_usd": 33745.09,
+          "sell_usd": 0.0
+        },
+        {
+          "address": "0x3c3339488d57992bd2496edab4f616e5613f940e",
+          "net_buy_usd": 27361.95,
+          "buy_usd": 27361.95,
+          "sell_usd": 0.0
         }
       ],
       "nansen": {
         "available": false
       },
       "evidence": [
-        "large-wallet net buy $80",
-        "CEX taker-buy 55%",
-        "15m volume 1.3x"
+        "large-wallet net buy $23,534",
+        "CEX taker-buy 57%"
       ]
     },
     {
-      "symbol": "RLUSDUSDT",
-      "base": "RLUSD",
-      "quote_volume_24h": 37741606.83,
-      "change_24h_pct": 0.02,
-      "volume_ratio_15m": 0.14,
-      "taker_buy_ratio": 0.93461,
-      "taker_acceleration_pp": 12.801,
-      "momentum_1h_pct": 0.01,
-      "pre_score": 66.0,
-      "captured_at": "2026-12-30T23:31:00.928Z",
+      "symbol": "SOLUSDT",
+      "base": "SOL",
+      "quote_volume_24h": 170594229.01,
+      "change_24h_pct": 1.522,
+      "volume_ratio_15m": 1.809,
+      "taker_buy_ratio": 0.67671,
+      "taker_acceleration_pp": 0.115,
+      "momentum_1h_pct": 0.822,
+      "pre_score": 78.4,
+      "captured_at": "2026-12-31T11:54:02.058Z",
       "signal": "NEUTRAL",
-      "arrival_score": 43.7,
-      "distribution_score": 27.7,
+      "arrival_score": 52.0,
+      "distribution_score": 36.0,
+      "score_meaning": "Evidence strength, not probability",
+      "pool": {
+        "network": "near",
+        "pool_address": "nep141:eth-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.omft.near___nep141:sol.omft.near",
+        "token_address": "sol.omft.near",
+        "token_side": "quote",
+        "token_symbol": "SOL",
+        "quote_symbol": "USDC",
+        "reserve_usd": 25353487.46,
+        "pool_name": "USDC / SOL",
+        "updated_at": "2026-12-29T16:45:04.609Z"
+      },
+      "large_trade_threshold_usd": 38030.23,
+      "large_buy_usd_6h": 0,
+      "large_sell_usd_6h": 0,
+      "large_net_usd_6h": 0,
+      "large_buy_ratio": 0.5,
+      "large_trade_count_6h": 0,
+      "largest_trade_usd": 0.0,
+      "unique_large_wallets_6h": 0,
+      "fresh_large_buyers_30m": 0,
+      "repeat_buyers_6h": 0,
+      "rotation_in_30m": 0,
+      "top_buy_wallets": [],
+      "nansen": {
+        "available": false
+      },
+      "evidence": [
+        "CEX taker-buy 68%",
+        "15m volume 1.8x"
+      ]
+    },
+    {
+      "symbol": "STRKUSDT",
+      "base": "STRK",
+      "quote_volume_24h": 66291965.41,
+      "change_24h_pct": 23.366,
+      "volume_ratio_15m": 1.094,
+      "taker_buy_ratio": 0.61615,
+      "taker_acceleration_pp": 8.597,
+      "momentum_1h_pct": 3.846,
+      "pre_score": 67.7,
+      "captured_at": "2026-12-31T11:54:02.362Z",
+      "signal": "NEUTRAL",
+      "arrival_score": 44.9,
+      "distribution_score": 33.5,
       "score_meaning": "Evidence strength, not probability",
       "pool": {
         "network": "solana",
-        "pool_address": "2JrJPZuyCRcJBu2LmuPMJ1fJsFugurhaBERCHe9D2LKq",
-        "token_address": "BiHrJQ4APV5Tt9wyGCPsd57cKB4PM4sC8UHcSMsFEftj",
+        "pool_address": "6RJi2E9ZKgCsYLbjJVnpMYdDx4Mw79DQHzvZw6QdRkDT",
+        "token_address": "HxA8JZmXPYrmX2JTNWSTZRHhYkJAYhWWH4FpnYP463XU",
         "token_side": "base",
-        "token_symbol": "RLUSD",
+        "token_symbol": "STRK",
         "quote_symbol": "USDC",
-        "reserve_usd": 1007986579.36,
-        "pool_name": "RLUSD / USDC",
-        "updated_at": "2026-12-24T17:11:46.998Z"
+        "reserve_usd": 61358096.5,
+        "pool_name": "STRK / USDC",
+        "updated_at": "2026-12-28T07:02:43.705Z"
+      },
+      "large_trade_threshold_usd": 92037.14,
+      "large_buy_usd_6h": 0,
+      "large_sell_usd_6h": 0,
+      "large_net_usd_6h": 0,
+      "large_buy_ratio": 0.5,
+      "large_trade_count_6h": 0,
+      "largest_trade_usd": 0.0,
+      "unique_large_wallets_6h": 0,
+      "fresh_large_buyers_30m": 0,
+      "repeat_buyers_6h": 0,
+      "rotation_in_30m": 0,
+      "top_buy_wallets": [],
+      "nansen": {
+        "available": false
+      },
+      "evidence": [
+        "CEX taker-buy 62%"
+      ]
+    },
+    {
+      "symbol": "ENAUSDT",
+      "base": "ENA",
+      "quote_volume_24h": 36573815.09,
+      "change_24h_pct": 2.309,
+      "volume_ratio_15m": 0.724,
+      "taker_buy_ratio": 0.58356,
+      "taker_acceleration_pp": 8.733,
+      "momentum_1h_pct": 1.101,
+      "pre_score": 61.5,
+      "captured_at": "2026-12-31T11:54:02.676Z",
+      "signal": "NEUTRAL",
+      "arrival_score": 43.6,
+      "distribution_score": 33.6,
+      "score_meaning": "Evidence strength, not probability",
+      "pool": {
+        "network": "solana",
+        "pool_address": "EfZrwReGdpfLgMTJfDTX5YakjdHgKzktA8asXdzWkc3",
+        "token_address": "ENzREZntJnjDeUeKmz3KTDuf6eiNCvnA812LZeTE2vTq",
+        "token_side": "base",
+        "token_symbol": "ENA",
+        "quote_symbol": "USDC",
+        "reserve_usd": 963574396.96,
+        "pool_name": "ENA / USDC",
+        "updated_at": "2026-12-24T22:01:27.391Z"
       },
       "large_trade_threshold_usd": 200000,
       "large_buy_usd_6h": 0,
@@ -1897,36 +1967,36 @@
         "available": false
       },
       "evidence": [
-        "CEX taker-buy 93%"
+        "CEX taker-buy 58%"
       ]
     },
     {
-      "symbol": "TAOUSDT",
-      "base": "TAO",
-      "quote_volume_24h": 57489193.33,
-      "change_24h_pct": -12.855,
-      "volume_ratio_15m": 0.332,
-      "taker_buy_ratio": 0.52398,
-      "taker_acceleration_pp": 2.709,
-      "momentum_1h_pct": 1.161,
-      "pre_score": 52.6,
-      "captured_at": "2026-12-30T23:31:01.327Z",
+      "symbol": "ETHUSDT",
+      "base": "ETH",
+      "quote_volume_24h": 516560136.88,
+      "change_24h_pct": 3.759,
+      "volume_ratio_15m": 1.095,
+      "taker_buy_ratio": 0.53794,
+      "taker_acceleration_pp": -9.847,
+      "momentum_1h_pct": 0.451,
+      "pre_score": 54.3,
+      "captured_at": "2026-12-31T11:54:03.414Z",
       "signal": "NEUTRAL",
-      "arrival_score": 38.1,
-      "distribution_score": 35.2,
+      "arrival_score": 42.8,
+      "distribution_score": 38.2,
       "score_meaning": "Evidence strength, not probability",
       "pool": {
-        "network": "solana",
-        "pool_address": "8EA4X4qBCZQWs7iei1BkfEcRRTZizkR8YpkpqLaBLM4X",
-        "token_address": "AcAmkPV1piWjt4MQZGLUSZ8eyfngcUjpMEbGXe4k2zMr",
-        "token_side": "base",
-        "token_symbol": "TAO",
+        "network": "near",
+        "pool_address": "nep141:eth-0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48.omft.near___nep141:eth.omft.near",
+        "token_address": "eth.omft.near",
+        "token_side": "quote",
+        "token_symbol": "ETH",
         "quote_symbol": "USDC",
-        "reserve_usd": 5039964051.98,
-        "pool_name": "TAO / USDC",
-        "updated_at": "2026-12-27T02:16:42.914Z"
+        "reserve_usd": 28388338.13,
+        "pool_name": "USDC / ETH",
+        "updated_at": "2026-12-26T22:52:46.352Z"
       },
-      "large_trade_threshold_usd": 200000,
+      "large_trade_threshold_usd": 42582.51,
       "large_buy_usd_6h": 0,
       "large_sell_usd_6h": 0,
       "large_net_usd_6h": 0,
